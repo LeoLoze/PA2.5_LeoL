@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sparseforge" 
+version = "0.1.0" 
+description = "Compares dense (NumPy) and sparse (SciPy CSR) matrix storage on finite element meshes"
+authors = [
+    { name = "Leo", email = "L.J.Lozek@student.tudelft.nl" }
+]
+dependencies = ["numpy>=1.0", "pandas>=1.0", "matplotlib>=3.0", "scipy>= 1.0"]
+
